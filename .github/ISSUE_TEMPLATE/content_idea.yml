@@ -8,13 +8,6 @@ body:
       value: |
         New content ideas go here.
   
-  - type: input
-    id: title
-    attributes:
-      label: Post (working) title 
-    validations:
-      required: true
-  
   - type: dropdown
     id: category
     attributes:
@@ -43,30 +36,11 @@ body:
       placeholder: "Explain how attackers can exfiltrate data by..."
     validations:
       required: true
-  
-  - type: textarea
-    id: interactive
-    attributes:
-      label: Interactive component idea?
-    validations:
-      required: false
-  
-  - type: dropdown
-    id: complexity
-    attributes:
-      label: Technical complexity
-      description: How deep does this go?
-      options:
-        - Beginner
-        - Intermediate
-        - Advanced
-    validations:
-      required: false
+
   
   - type: input
     id: resources
     attributes:
       label: Useful info to finish the issue
-      description: Any links or resources that would prove useful?
     validations:
       required: false
