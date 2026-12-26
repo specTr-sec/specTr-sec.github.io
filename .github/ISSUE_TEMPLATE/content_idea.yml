@@ -11,19 +11,12 @@ body:
   - type: dropdown
     id: category
     attributes:
-      label: Content category
+      label: Category
       options:
-        - Cryptography
-        - Web Security
-        - Network Security
-        - Malware Analysis
-        - Penetration Testing
-        - Secure Development
-        - Security Tool
-        - CTF Writeup
-        - Research Notes
-        - Digital Forensics
-        - Opinion Piece
+        - Notes
+        - Articles
+        - Write ups
+        - Projects
         - Other
     validations:
       required: true
@@ -31,16 +24,7 @@ body:
   - type: textarea
     id: concept
     attributes:
-      label: Core concept
-      description: The main security concept explored
-      placeholder: "Explain how attackers can exfiltrate data by..."
+      label: What is it?
+      description: The idea explored
     validations:
       required: true
-
-  
-  - type: input
-    id: resources
-    attributes:
-      label: Useful info to finish the issue
-    validations:
-      required: false
