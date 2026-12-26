@@ -28,4 +28,3 @@ body:
       description: The idea explored
     validations:
       required: true
-  

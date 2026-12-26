@@ -8,21 +8,6 @@ body:
       value: |
         Thanks for reporting an issue! Please fill out the details below.
   
-  - type: dropdown
-    id: bug-type
-    attributes:
-      label: What type of bug is this?
-      options:
-        - Broken routing
-        - Interactive component not working
-        - Styling/layout issue
-        - Build/deployment failure
-        - Performance issue
-        - Accessibility issue
-        - Other
-    validations:
-      required: true
-  
   - type: input
     id: affected-post
     attributes:
@@ -54,34 +39,10 @@ body:
     id: reproduction
     attributes:
       label: Steps to reproduce
-      description: How can you consistently trigger this bug?
       placeholder: |
         1. Navigate to /posts/xss-demo
         2. Enter '<script>alert(1)</script>' in the input
         3. Click 'Unsafe Render'
         4. Nothing happens
-    validations:
-      required: false
-  
-  - type: dropdown
-    id: browser
-    attributes:
-      label: Browser
-      options:
-        - Chrome/Edge
-        - Firefox
-        - Safari
-        - Mobile browser
-        - Multiple browsers
-        - Not applicable
-    validations:
-      required: false
-  
-  - type: textarea
-    id: additional
-    attributes:
-      label: Additional context
-      description: Console errors, screenshots, or anything else relevant
-      placeholder: "Console shows: Uncaught ReferenceError..."
     validations:
       required: false
